@@ -51,6 +51,7 @@ Every entry is open source and checked by hand. Each section starts with where t
 - [BetterWispr](https://github.com/opennookorg/betterwispr) - Hold-to-talk dictation for macOS that transcribes on device with Whisper, Parakeet or Apple speech and types into any app.
 - [yogurt](https://github.com/FrigadeHQ/yogurt) - Meeting recorder that transcribes and summarizes microphone and call audio on your own machine, with speaker names from Zoom, Teams and Meet.
 - [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) - Real-time local speech to text built on streaming research (SimulStreaming, WhisperStreaming), with speaker diarization and an OpenAI-compatible API.
+- [Nola Translator](https://github.com/CerealAxis/Nola-Translator) - Desktop app for microphone and system-audio transcription with live bilingual captions, using locally installed recognition and translation models or configured cloud providers.
 
 ## Text to speech
 
